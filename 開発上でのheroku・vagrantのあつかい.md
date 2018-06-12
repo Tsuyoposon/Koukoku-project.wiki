@@ -47,6 +47,14 @@ $ git push
 $ git push staging issues-00:master --force
 ```
 
+### 環境変数の入れ方
+```rb:
+# 本番環境
+$ heroku config:set NANTOKA="nantoka" --remote heroku
+# ステージング
+$ heroku config:set NANTOKA="nantoka" --remote staging
+```
+
 
 ### 参考サイト
 - [Herokuでステージング環境をブランチを切って作成する](http://kayakuguri.github.io/blog/2014/07/02/heroku-staging/)
