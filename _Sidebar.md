@@ -5,4 +5,4 @@
     - [heroku](https://github.com/Tsuyoposon/Koukoku-project/wiki/heroku)
 - [開発フローについて](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発フローについて)
 - 関連ドキュメント
-    - [Account Activity API]()
+    - [Account Activity API](https://github.com/Tsuyoposon/Koukoku-project/wiki/Account-Activity-API)
