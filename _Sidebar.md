@@ -1,3 +1,5 @@
 - [HOME](https://github.com/Tsuyoposon/Koukoku-project/wiki)
 - [開発はじめの設定](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発はじめの設定について)
-- [heroku/vagrantについて](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのheroku・vagrantのあつかい)
+- 開発環境について
+    - [vagrant](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのheroku・vagrantのあつかい)
+    - [heroku](https://github.com/Tsuyoposon/Koukoku-project/wiki/heroku)
