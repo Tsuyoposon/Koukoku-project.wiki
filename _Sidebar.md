@@ -1,8 +1,8 @@
 - [HOME](https://github.com/Tsuyoposon/Koukoku-project/wiki)
 - [開発はじめの設定](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発はじめの設定について)
 - 開発環境について
-    - [vagrant](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのheroku・vagrantのあつかい)
-    - [heroku](https://github.com/Tsuyoposon/Koukoku-project/wiki/heroku)
+    - [vagrant](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのvagrantのあつかい)
+    - [heroku](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのherokuのあつかい)
 - [開発フローについて](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発フローについて)
 - 関連ドキュメント
     - [Account Activity API](https://github.com/Tsuyoposon/Koukoku-project/wiki/Account-Activity-API)
