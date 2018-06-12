@@ -23,7 +23,7 @@ $ export -p
 $ export -p | grep なんとか
 
 # 環境変数を加える
-$ export TEST="hoge"
+$ echo 'export TEST="hoge"' >> ~/.profile
 
 # 指定変数を削除
 $ export -n なんとか
