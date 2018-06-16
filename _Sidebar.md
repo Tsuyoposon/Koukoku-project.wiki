@@ -5,5 +5,5 @@
     - [heroku](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのherokuのあつかい)
 - [開発フローについて](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発フローについて)
 - 関連ドキュメント
-    - [Account Activity API](https://github.com/Tsuyoposon/Koukoku-project/wiki/Account-Activity-API)
+    - [Account Activity API](https://github.com/Tsuyoposon/Koukoku-project/wiki/Twitter)
     - [Personality-Insights](https://github.com/Tsuyoposon/Koukoku-project/wiki/Personality-Insights)
