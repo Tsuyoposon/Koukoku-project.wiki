@@ -1,3 +1,0 @@
-- [Account Activity API ドキュメント](https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/overview)
-- [Getting started with webhooks](https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/guides/getting-started-with-webhooks)
-- [Premium Account Activity API](https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/api-reference/aaa-premium)
