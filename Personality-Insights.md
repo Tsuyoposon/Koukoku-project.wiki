@@ -1,1 +1,2 @@
-- [Personality Insights チュートリアル](https://console.bluemix.net/docs/services/personality-insights/getting-started.html#gettingStarted)
+- [Personality Insights ドキュメント](https://console.bluemix.net/docs/services/personality-insights/getting-started.html#gettingStarted)
+- [Personality Insights API リファレンス](https://www.ibm.com/watson/developercloud/personality-insights/api/v3/curl.html?curl)
