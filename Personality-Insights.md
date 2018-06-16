@@ -1,0 +1,1 @@
+- [Personality Insights チュートリアル](https://console.bluemix.net/docs/services/personality-insights/getting-started.html#gettingStarted)
