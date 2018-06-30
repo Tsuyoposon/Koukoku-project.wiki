@@ -28,3 +28,11 @@ $ echo 'export TEST="hoge"' >> ~/.profile
 # 指定変数を削除
 $ export -n なんとか
 ```
+
+### mysqlのmigrate設定
+```rb
+# モデル(table)を変更したら
+$ FLASK_APP=receve_api.py flask db migrate
+$ FLASK_APP=receve_api.py flask db upgrade
+
+```
