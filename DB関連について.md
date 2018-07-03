@@ -21,10 +21,10 @@ flask_migrateにはmigrate:resetのようなコマンドが無いので
 でDBのresetを行う
 ```rb
 # DBを削除
-$ mysql -u root -p -e "delete database koukokuDB"
+$ mysql -u root -p -e "drop database DB"
 
 # DBを生成
-$ mysql -u root -p -e "create database koukokuDB"
+$ mysql -u root -p -e "create database DB"
 
 # migrateファイルに沿ってテーブルを変更
 $ FLASK_APP=receve_api.py flask db upgrade
