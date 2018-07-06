@@ -37,3 +37,17 @@ $ FLASK_APP=receve_api.py flask db upgrade
 - 別のコンテナにmysql
 ### heroku
 -  アドオンを入れて自動生成されたpostgre
+```
+Tsuyoposon:Koukoku-project tsuyoshi$ heroku run FLASK_APP=receve_api.py flask shell --remote staging
+ ▸    heroku-cli: update available from 6.13.5 to 6.99.0-ec9edad
+Running FLASK_APP=receve_api.py flask shell on ⬢ koukoku-project-develop... up, run.6193 (Free)
+Python 3.6.5 (default, May  4 2018, 18:15:35) 
+[GCC 5.4.0 20160609] on linux
+App: receve_api [production]
+Instance: /app/instance
+>>> from twitter_receve.koukokuDB.database import db
+>>> db.drop_all()
+>>> db.create_all()
+>>> 
+now exiting InteractiveConsole...
+```
