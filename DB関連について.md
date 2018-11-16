@@ -14,21 +14,15 @@ $ FLASK_APP=receve_api.py flask db upgrade
 ```
 
 ### migrate:resetがしたい時
-flask_migrateにはmigrate:resetのようなコマンドが無いので  
-- DBを削除→DBを生成
-- upgradeし直す
-
-でDBのresetを行う
-```rb
-# DBを削除
-$ mysql -u root -p -e "drop database DB"
-
-# DBを生成
-$ mysql -u root -p -e "create database DB"
-
-# migrateファイルに沿ってテーブルを変更
-$ FLASK_APP=receve_api.py flask db upgrade
+flask_migrateにはmigrate:resetのようなコマンドが無いので 
+ 
 ```
+$ FLASK_APP=receve_api.py flask shell
+>>> from DB.koukokuDB.database import db
+>>> db.drop_all()
+>>> db.create_all()
+```
+
 
 ### vagrant 
 - ローカルにmysql
@@ -39,7 +33,7 @@ $ FLASK_APP=receve_api.py flask db upgrade
 -  アドオンを入れて自動生成されたpostgre
 ```
 $ heroku run FLASK_APP=receve_api.py flask shell --remote staging
->>> from twitter_receve.koukokuDB.database import db
+>>> from DB.koukokuDB.database import db
 >>> db.drop_all()
 >>> db.create_all()
 >>> 
