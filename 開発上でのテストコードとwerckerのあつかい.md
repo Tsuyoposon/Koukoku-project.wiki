@@ -16,7 +16,7 @@
 $ python -m unittest discover test_code/webhook_process_test -v
 
 # 個別のテスト実行
-$ python -m unittest test_code.webhook_process_test.follow_catch_test -v
+$ python -m unittest test_code.webhook_process_test.test_follow_catch -v
 ```
 
 ### wrecker
