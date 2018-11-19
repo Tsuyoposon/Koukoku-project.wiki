@@ -5,9 +5,9 @@
 - テストとして```unittest```を利用する
 - mockは対応する様にファイルを作成する
 - ファイル構成
-    - test_code/なんとか_test/なんとかのこまかい_test.py
+    - test_code/なんとか_test/test_なんとかのこまかい.py
     - test_code/なんとか_mock/なんとかのこまかい_mock.py
-    - 例）test_code/webhook_process_test.follow_catch_test.py
+    - 例）test_code/webhook_process_test.test_follow_catch.py
     - 例）test_code/webhook_process_mock.follow_catch_mock.py
 
 ### テストコードの実行
