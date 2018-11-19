@@ -2,7 +2,7 @@
 - [開発はじめの設定](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発はじめの設定について)
 - 開発環境について
     - [vagrant](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのvagrantのあつかい)
-    - [wercker](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのvagrantのあつかい)
+    - [wercker](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのwerckerのあつかい)
     - [heroku](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発上でのherokuのあつかい)
     - [DB関連について](https://github.com/Tsuyoposon/Koukoku-project/wiki/DB関連について)
 - [開発フローについて](https://github.com/Tsuyoposon/Koukoku-project/wiki/開発フローについて)
