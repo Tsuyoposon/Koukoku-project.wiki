@@ -1,6 +1,8 @@
 ## 管理方法
 flask_sqlalchemyを利用してmysqlでもpostgreでも使えるようにする  
 migrateはflask_migrateを利用する
+### vagrantでのmysql
+- shellコマンドで作成できなかったので初めての起動時に`create database koukokuDB;`を行う
 
 ### DBのテーブルの生成方法
 ```rb
