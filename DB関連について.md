@@ -20,9 +20,10 @@ flask_migrateにはmigrate:resetのようなコマンドが無いので
  
 ```
 $ FLASK_APP=receve_api.py flask shell
->>> from DB.koukokuDB.database import db
->>> db.drop_all()
->>> db.create_all()
+from DB.koukokuDB.database import reset_db
+from DB.koukokuDB.models import Recommen_item
+reset_db(app)
+Recommen_item.set_recommen_items(app)
 ```
 
 
