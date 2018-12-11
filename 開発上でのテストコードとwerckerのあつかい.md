@@ -13,7 +13,7 @@
 ### テストコードの実行
 ```rb
 # 全体のテスト実行
-$ python -m unittest discover test_code/webhook_process_test -v
+$ sh test_code/test_all.sh
 
 # 個別のテスト実行
 $ python -m unittest test_code.webhook_process_test.test_follow_catch -v
